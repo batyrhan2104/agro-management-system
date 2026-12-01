@@ -1,5 +1,5 @@
-
 bin/
 *.class
 .vscode/
-report.txt
+.env
+*.log

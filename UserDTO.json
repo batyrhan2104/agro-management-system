@@ -1,0 +1,9 @@
+
+{
+  "userId": 101,
+  "username": "shabayev",
+  "email": "user@example.com",
+  "role": "AGRONOMIST",
+  "status": "ACTIVE",
+  "createdAt": "2026-11-10T14:30:00Z"
+}
