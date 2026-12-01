@@ -1,0 +1,6 @@
+AGRO MONITORING REPORT
+----------------------
+Temperature: 25 C
+Humidity: 60%
+Soil Moisture: 45%
+Status: Normal
