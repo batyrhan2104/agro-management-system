@@ -28,4 +28,4 @@ Clean Architecture
 
 Student Project
 
-# Smart Agro Monitoring System
+# Agro Management System v1.0
