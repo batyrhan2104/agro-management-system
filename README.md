@@ -1,5 +1,4 @@
-
-# Smart Agriculture System
+# Agro System Version B
 
 ## Project Description
 
