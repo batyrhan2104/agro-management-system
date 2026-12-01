@@ -27,3 +27,5 @@ Clean Architecture
 ## Author
 
 Student Project
+
+# Agro Management System v1.0
